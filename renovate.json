@@ -1,28 +1,17 @@
 {
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": ["config:recommended"],
-	"customManagers": [
-		{
-			"customType": "regex",
-			"description": "keep hk.pkl amends/import versions in sync with the hk release",
-			"managerFilePatterns": ["/(^|/)hk\\.pkl$/"],
-			"matchStrings": [
-				"download/v(?<currentValue>\\d+\\.\\d+\\.\\d+)/hk@",
-				"/hk@(?<currentValue>\\d+\\.\\d+\\.\\d+)#"
-			],
-			"depNameTemplate": "jdx/hk",
-			"datasourceTemplate": "github-releases"
-		}
-	],
+	"minimumReleaseAge": "1 day",
 	"platformAutomerge": true,
 	"platformCommit": "enabled",
-	"rebaseWhen": "behind-base-branch",
 	"postUpdateOptions": ["pnpmDedupe"],
+	"prConcurrentLimit": 5,
+	"prHourlyLimit": 0,
+	"rebaseWhen": "behind-base-branch",
 	"lockFileMaintenance": {
 		"enabled": true,
 		"automerge": true
 	},
-	"minimumReleaseAge": "1 day",
 	"packageRules": [
 		{
 			"description": "automerge everything except major once checks pass",
@@ -30,9 +19,21 @@
 			"automerge": true
 		},
 		{
-			"description": "group mise tool bumps",
+			"description": "request review on all major updates",
+			"matchUpdateTypes": ["major"],
+			"reviewers": ["OliverFlecke"]
+		},
+		{
+			"description": "group mise tool minor/patch bumps",
 			"matchManagers": ["mise"],
-			"groupName": "mise tools"
+			"matchUpdateTypes": ["minor", "patch"],
+			"groupName": "mise tools (non-major)"
+		},
+		{
+			"description": "group mise tool major bumps",
+			"matchManagers": ["mise"],
+			"matchUpdateTypes": ["major"],
+			"groupName": "mise tools (major)"
 		},
 		{
 			"description": "bump hk in mise.toml and hk.pkl together",
@@ -57,12 +58,19 @@
 			"description": "wait 7 days before major PRs",
 			"matchUpdateTypes": ["major"],
 			"minimumReleaseAge": "7 days"
-		},
+		}
+	],
+	"customManagers": [
 		{
-			"description": "mirror old dependabot ignore",
-			"matchPackageNames": ["typescript"],
-			"matchUpdateTypes": ["major"],
-			"enabled": false
+			"customType": "regex",
+			"description": "keep hk.pkl amends/import versions in sync with the hk release",
+			"managerFilePatterns": ["/(^|/)hk\\.pkl$/"],
+			"matchStrings": [
+				"download/v(?<currentValue>\\d+\\.\\d+\\.\\d+)/hk@",
+				"/hk@(?<currentValue>\\d+\\.\\d+\\.\\d+)#"
+			],
+			"depNameTemplate": "jdx/hk",
+			"datasourceTemplate": "github-releases"
 		}
 	]
 }
