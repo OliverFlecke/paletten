@@ -1,5 +1,5 @@
 [tools]
-"npm:@biomejs/biome" = "2.6.9"
+"npm:@biomejs/biome" = "2.6.10"
 hk = "2.15.0"
 node = "26.14"
 pnpm = "12.26"
