@@ -2,6 +2,6 @@
 "npm:@biomejs/biome" = "2.6.12"
 hk = "2.18.0"
 node = "26.15"
-pnpm = "12.30"
+pnpm = "12.31"
 wrangler = { version = "4.177", allow_builds = ["esbuild", "sharp", "workerd"] }
 yamllint = "latest"
