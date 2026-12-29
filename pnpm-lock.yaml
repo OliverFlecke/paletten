@@ -43,8 +43,8 @@ importers:
         version: 19.3.1(react@19.3.1)
     devDependencies:
       '@css-modules-kit/ts-plugin':
-        specifier: 1.4.2
-        version: 1.4.2(typescript@7.1.2)
+        specifier: 2.0.0
+        version: 2.0.0(typescript@7.1.2)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -79,19 +79,19 @@ packages:
     resolution: {integrity: sha512-/XKpKDakL//LZ66bq1XsZOswuqeI5MZqPLDu18o3XdkU1fNJ7bdPtzgnc4ZNS+bBGHV0FJG8jjb8SwcC3nNVQQ==}
     engines: {node: '>=6.9.0'}
 
-  '@css-modules-kit/core-strada@1.4.2':
-    resolution: {integrity: sha512-IS4HsgxQ1h1qA6XfqJUfzRViq+iDx6K7wH71FxuvDmGNZZJfKXWJdRthIwx/xh7rPs3I2DfffZ2REH1EyXxgjQ==}
-    engines: {node: '>=22.12.0'}
+  '@css-modules-kit/core-strada@2.0.0':
+    resolution: {integrity: sha512-lWP4N3OZNfDHBWLGJr1JsFxHSt0BlBxU3IXP0/1ijRmEJs3rW8jDYImU+yCWWD5uBK/QQHN1VTZZMbikhg5fUw==}
+    engines: {node: '>=22.22.0'}
     peerDependencies:
       typescript: ^5.7.3 || ^6.0.0
 
-  '@css-modules-kit/core@1.4.2':
-    resolution: {integrity: sha512-S+PUmpByTIR2QQrGa9SEBMd1d4rFLux9vkbWZdO/d46zFsWdM41Idut1nexxWpG43YC/7Z6P8h6lF+TL2Ezm9w==}
-    engines: {node: '>=22.12.0'}
+  '@css-modules-kit/core@2.0.0':
+    resolution: {integrity: sha512-AH+vq8hmJv+qbzwq6ZNZ7SKDCWtm/7s4mj16X4szZo3OwpjFffhjAHX3tqM5zIRSY/a+ioUdgPpfq4IGqlwK3A==}
+    engines: {node: '>=22.22.0'}
 
-  '@css-modules-kit/ts-plugin@1.4.2':
-    resolution: {integrity: sha512-AjSLd5gDxlM2R1HonTk5criEuMNzIyIFgYeluN1EKVABjaniCe7jPyT7uLAvLkWcoMhxMaGIvyW9x6nFaj7WbA==}
-    engines: {node: '>=22.12.0'}
+  '@css-modules-kit/ts-plugin@2.0.0':
+    resolution: {integrity: sha512-66HVfxyhMwsa0PeQpnXjbb8S1BpCI/f3oZxq/rhKlwriTAJZC4Zmu2dxvgMc2fQbzlr6wndP2YvDIquV1jyoVQ==}
+    engines: {node: '>=22.22.0'}
     peerDependencies:
       typescript: ^5.6.3 || ^6.0.0
 
@@ -621,22 +621,22 @@ packages:
   '@visx/vendor@4.0.0':
     resolution: {integrity: sha512-LoBNzWjTXzBfu095BQxB14IwZQHHOLs8ZMzM6t2FL4ZGORaACgLcmXRRLhFo0VmRR8L7iNTM4HHc1j6yFvzsAA==}
 
-  '@volar/language-core@2.4.31':
-    resolution: {integrity: sha512-OM+OZfynHa1/4WlC8klqvwTQVmhYUZuwpAKdfl/rlvK8jaIozMD5qwXsOkxcRJA2tC+TEFsG1K81lNP4s/IAzQ==}
+  '@volar/language-core@2.4.36':
+    resolution: {integrity: sha512-px5Bgk9lEeYJpnEsn86A1Rtz/KWzA0j+J/BbHOOdHlEH6N6nIxE9qvCO21STTjJ5neL9GmKYthAMjfeboil1Sw==}
 
-  '@volar/language-service@2.4.31':
-    resolution: {integrity: sha512-LM9HFsBVhHZ7RbFUZK9P23FvamK8XCDcN0kNgOTts02wVgnygo3ReLbmBmUZ3GuYnrYn6HHoQvqk/eHIzzTnrg==}
+  '@volar/language-service@2.4.36':
+    resolution: {integrity: sha512-h8+7/BzMww3CDcG+fZPTAtQmnzPElYFpjRu0GlAB+Y2ASe7+8VVZ6vvCjQsuwio6KpeD1h4LgZZxUJoVlPf3Yw==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
       typescript:
         optional: true
 
-  '@volar/source-map@2.4.31':
-    resolution: {integrity: sha512-odi31S3mKm57aO7Pd5P624FmGIB49U4lUPnYRUKvCDa8WZy5N5Yb+GMp2WJNaeIr4+q0ijNpuHsJLrfEiWvHtA==}
+  '@volar/source-map@2.4.36':
+    resolution: {integrity: sha512-Guja5M9n2UXgzLOpWHKAW9e7396Sl9HEcl8a0YzCA+uLuugTb1eR4MRDMkKxOF87eocotWxk/luxkbeJ6eguZQ==}
 
-  '@volar/typescript@2.4.31':
-    resolution: {integrity: sha512-OBHLLAi03AmaRWqzytdFhgtW2B3HM+2/vXFkvnZAlEKltalUTyu+No7g9aZx7e9efrDLOtHsd/3PgCHSfgVJ/Q==}
+  '@volar/typescript@2.4.36':
+    resolution: {integrity: sha512-MZWPEOwz8KUWr3aNZmTtnQ5GFtyiDLi09I9nbCRC4hH2RnNhskI07iTjSTOxTGdNXE95wKrxLyqijb98EVrfOw==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
@@ -1026,24 +1026,24 @@ snapshots:
       '@babel/helper-string-parser': 7.29.15
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@css-modules-kit/core-strada@1.4.2(typescript@7.1.2)':
+  '@css-modules-kit/core-strada@2.0.0(typescript@7.1.2)':
     dependencies:
-      '@css-modules-kit/core': 1.4.2
+      '@css-modules-kit/core': 2.0.0
       typescript: 7.1.2
 
-  '@css-modules-kit/core@1.4.2':
+  '@css-modules-kit/core@2.0.0':
     dependencies:
       postcss: 8.5.34
       postcss-safe-parser: 7.1.0(postcss@8.5.34)
       postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
 
-  '@css-modules-kit/ts-plugin@1.4.2(typescript@7.1.2)':
+  '@css-modules-kit/ts-plugin@2.0.0(typescript@7.1.2)':
     dependencies:
-      '@css-modules-kit/core': 1.4.2
-      '@css-modules-kit/core-strada': 1.4.2(typescript@7.1.2)
-      '@volar/language-core': 2.4.31
-      '@volar/typescript': 2.4.31(typescript@7.1.2)
+      '@css-modules-kit/core': 2.0.0
+      '@css-modules-kit/core-strada': 2.0.0(typescript@7.1.2)
+      '@volar/language-core': 2.4.36
+      '@volar/typescript': 2.4.36(typescript@7.1.2)
       typescript: 7.1.2
 
   '@emnapi/runtime@1.11.3':
@@ -1428,25 +1428,25 @@ snapshots:
       d3-time-format: 4.1.0
       internmap: 2.0.3
 
-  '@volar/language-core@2.4.31':
+  '@volar/language-core@2.4.36':
     dependencies:
-      '@volar/source-map': 2.4.31
+      '@volar/source-map': 2.4.36
 
-  '@volar/language-service@2.4.31(typescript@7.1.2)':
+  '@volar/language-service@2.4.36(typescript@7.1.2)':
     dependencies:
-      '@volar/language-core': 2.4.31
+      '@volar/language-core': 2.4.36
       vscode-languageserver-protocol: 3.18.7
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
       typescript: 7.1.2
 
-  '@volar/source-map@2.4.31': {}
+  '@volar/source-map@2.4.36': {}
 
-  '@volar/typescript@2.4.31(typescript@7.1.2)':
+  '@volar/typescript@2.4.36(typescript@7.1.2)':
     dependencies:
-      '@volar/language-core': 2.4.31
-      '@volar/language-service': 2.4.31(typescript@7.1.2)
+      '@volar/language-core': 2.4.36
+      '@volar/language-service': 2.4.36(typescript@7.1.2)
       path-browserify: 1.0.1
       vscode-uri: 3.2.0
     optionalDependencies:
