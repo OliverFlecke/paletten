@@ -43,8 +43,8 @@ importers:
         version: 19.3.1(react@19.3.1)
     devDependencies:
       '@css-modules-kit/ts-plugin':
-        specifier: 2.0.0
-        version: 2.0.0(typescript@7.1.2)
+        specifier: 2.0.1
+        version: 2.0.1(typescript@7.1.2)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -79,18 +79,18 @@ packages:
     resolution: {integrity: sha512-/XKpKDakL//LZ66bq1XsZOswuqeI5MZqPLDu18o3XdkU1fNJ7bdPtzgnc4ZNS+bBGHV0FJG8jjb8SwcC3nNVQQ==}
     engines: {node: '>=6.9.0'}
 
-  '@css-modules-kit/core-strada@2.0.0':
-    resolution: {integrity: sha512-lWP4N3OZNfDHBWLGJr1JsFxHSt0BlBxU3IXP0/1ijRmEJs3rW8jDYImU+yCWWD5uBK/QQHN1VTZZMbikhg5fUw==}
+  '@css-modules-kit/core-strada@2.0.1':
+    resolution: {integrity: sha512-/ImrUCEIBS6HFufRxoFE0J+utybKfCgYtF3dhCI/gW0EzbnS0bpN5zts9vSFW2xM7kmyA5H8zVNwJvyokQHlkA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       typescript: ^5.7.3 || ^6.0.0
 
-  '@css-modules-kit/core@2.0.0':
-    resolution: {integrity: sha512-AH+vq8hmJv+qbzwq6ZNZ7SKDCWtm/7s4mj16X4szZo3OwpjFffhjAHX3tqM5zIRSY/a+ioUdgPpfq4IGqlwK3A==}
+  '@css-modules-kit/core@2.0.1':
+    resolution: {integrity: sha512-qc6slGAMyqPgGKSyt/pPv7lLzT6WkYFgNW+yxNSdnnC/D229jDphublHki4NM4rYcqgwChdUBdeqWyjfgvGsIw==}
     engines: {node: '>=22.22.0'}
 
-  '@css-modules-kit/ts-plugin@2.0.0':
-    resolution: {integrity: sha512-66HVfxyhMwsa0PeQpnXjbb8S1BpCI/f3oZxq/rhKlwriTAJZC4Zmu2dxvgMc2fQbzlr6wndP2YvDIquV1jyoVQ==}
+  '@css-modules-kit/ts-plugin@2.0.1':
+    resolution: {integrity: sha512-MX4bbeCEnpqHuIDyu6GDYcMH3gRq0RJGJmJtylVUzNCon/BQEVp4kokP/huqx134+hpcoznowzzbpBrHbRya8A==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       typescript: ^5.6.3 || ^6.0.0
@@ -1026,22 +1026,22 @@ snapshots:
       '@babel/helper-string-parser': 7.29.15
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@css-modules-kit/core-strada@2.0.0(typescript@7.1.2)':
+  '@css-modules-kit/core-strada@2.0.1(typescript@7.1.2)':
     dependencies:
-      '@css-modules-kit/core': 2.0.0
+      '@css-modules-kit/core': 2.0.1
       typescript: 7.1.2
 
-  '@css-modules-kit/core@2.0.0':
+  '@css-modules-kit/core@2.0.1':
     dependencies:
       postcss: 8.5.34
       postcss-safe-parser: 7.1.0(postcss@8.5.34)
       postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
 
-  '@css-modules-kit/ts-plugin@2.0.0(typescript@7.1.2)':
+  '@css-modules-kit/ts-plugin@2.0.1(typescript@7.1.2)':
     dependencies:
-      '@css-modules-kit/core': 2.0.0
-      '@css-modules-kit/core-strada': 2.0.0(typescript@7.1.2)
+      '@css-modules-kit/core': 2.0.1
+      '@css-modules-kit/core-strada': 2.0.1(typescript@7.1.2)
       '@volar/language-core': 2.4.36
       '@volar/typescript': 2.4.36(typescript@7.1.2)
       typescript: 7.1.2
